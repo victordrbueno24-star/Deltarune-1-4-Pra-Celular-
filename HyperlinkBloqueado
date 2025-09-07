@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Hyperlink bloqueado</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body, html {
+      height: 100%;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+    /* Fundo com vídeo */
+    .video-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+    /* Conteúdo central */
+    .centered {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+    }
+    .centered a {
+      display: inline-block;
+      font-size: 2rem;
+      color: white;
+      text-decoration: none;
+      padding: 15px 30px;
+      border: 2px solid white;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.5);
+      transition: 0.3s;
+    }
+    .centered a:hover {
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop class="video-background">
+    <source src="lv_0_20250906222314.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+  </video>
+
+  <!-- Link central -->
+  <div class="centered">
+    <a href="https://www.mediafire.com/file/j5wnint86puw4zi/%25F0%259F%2595%25B9%25EF%25B8%258F_DELTARUNE_CAP_1234_PTBR_.apk/file?dkey=5fmahm9egb8&r=348" target="_blank">
+      Hyperlink bloqueado
+    </a>
+  </div>
+</body>
+</html>
